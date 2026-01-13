@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Face | Robo Follow</title>
+
+    <!-- Load Global CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="card-title">HUMAN RECOGNITION AND FOLLOWING SYSTEM</div>
+    <div class="card-subtitle">Upload a face image to begin tracking</div>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+
+        <!-- Name Input -->
+        <input type="text" name="name" placeholder="Enter Name" required>
+
+        <!-- Custom File Upload -->
+        <label for="file" class="file-label">Choose Face Image</label>
+        <input id="file" type="file" name="image" accept="image/*" required class="hidden-file">
+
+        <!-- Start Button -->
+        <button type="submit">Start</button>
+    </form>
+
+</div>
+
+</body>
+</html>

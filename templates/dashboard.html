@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Robo Vision Dashboard</title>
+
+    <!-- Load Global CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- Load Dashboard JS -->
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}" defer></script>
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- LEFT SIDE — VIDEO STREAM -->
+    <div class="video-area">
+        <img id="video-stream" src="/video_feed">
+    </div>
+
+    <!-- RIGHT SIDE — INFO PANEL -->
+    <div class="info-panel">
+
+        <div class="dashboard-title">👾 Robo Follow Dashboard</div>
+
+        <div class="info-box">
+            <span class="info-label">Name:</span>
+            <span class="info-value" id="name">-</span>
+        </div>
+
+        <div class="info-box">
+            <span class="info-label">Position:</span>
+            <span class="info-value" id="position">-</span>
+        </div>
+
+        <div class="info-box">
+            <span class="info-label">Distance:</span>
+            <span class="info-value" id="distance">-</span>
+        </div>
+
+        <div class="info-box">
+            <span class="info-label">Confidence:</span>
+            <span class="info-value" id="confidence">-</span>
+        </div>
+
+        <div class="info-box">
+            <span class="info-label">Identity Match:</span>
+            <span class="info-value" id="identity">-</span>
+        </div>
+
+        <div class="info-box">
+            <span class="info-label">Follow Mode:</span>
+            <span class="info-value follow-off" id="follow">OFF</span>
+        </div>
+
+        <button onclick="toggleFollow()">Toggle Follow</button>
+        <button onclick="exitDashboard()">Exit</button>
+    </div>
+
+</div>
+
+</body>
+</html>
